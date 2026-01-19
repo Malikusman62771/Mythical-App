@@ -1,0 +1,221 @@
+.favorites-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.favorites-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.favorites-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.favorites-count {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  min-height: 400px;
+  padding: 2rem 0;
+}
+
+.empty-favorites {
+  text-align: center;
+  padding: 6rem 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 30px;
+  border: 2px dashed rgba(251, 191, 36, 0.3);
+  backdrop-filter: blur(10px);
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+  animation: pulse 2s infinite;
+}
+
+.empty-favorites h3 {
+  font-size: 1.8rem;
+  color: #fbbf24;
+  margin-bottom: 1rem;
+}
+
+.empty-favorites p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.explore-btn {
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(251, 191, 36, 0.3);
+}
+
+.explore-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(251, 191, 36, 0.4);
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 4rem 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 2px dashed rgba(251, 191, 36, 0.3);
+  backdrop-filter: blur(5px);
+}
+
+.no-results h3 {
+  margin: 0 0 1rem 0;
+  color: #fbbf24;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.no-results p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .favorites-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .favorites-section {
+    padding: 0 1rem;
+  }
+
+  .favorites-header h2 {
+    font-size: 2rem;
+  }
+
+  .favorites-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+  }
+
+  .empty-favorites {
+    padding: 4rem 1.5rem;
+  }
+
+  .empty-icon {
+    font-size: 3rem;
+  }
+
+  .empty-favorites h3 {
+    font-size: 1.5rem;
+  }
+
+  .explore-btn {
+    width: 100%;
+    padding: 0.8rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .favorites-section {
+    padding: 0 0.5rem;
+  }
+
+  .favorites-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .favorites-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem 0;
+  }
+
+  .empty-favorites {
+    padding: 3rem 1rem;
+  }
+
+  .empty-icon {
+    font-size: 2.5rem;
+  }
+
+  .empty-favorites h3 {
+    font-size: 1.3rem;
+  }
+
+  .empty-favorites p {
+    font-size: 1rem;
+  }
+}
+
+/* Light theme adjustments */
+[data-theme="light"] .favorites-header h2 {
+  background: linear-gradient(135deg, var(--accent-primary), #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme="light"] .favorites-count {
+  color: var(--text-secondary);
+}
+
+[data-theme="light"] .empty-favorites {
+  background: var(--card-bg);
+  border: 2px dashed rgba(251, 191, 36, 0.2);
+}
+
+[data-theme="light"] .empty-favorites h3 {
+  color: var(--accent-primary);
+}
+
+[data-theme="light"] .empty-favorites p {
+  color: var(--text-secondary);
+}
+
+[data-theme="light"] .explore-btn {
+  background: linear-gradient(135deg, var(--accent-primary), #f59e0b);
+}
+
+[data-theme="light"] .no-results {
+  background: var(--card-bg);
+  border: 2px dashed rgba(251, 191, 36, 0.2);
+}
+
+[data-theme="light"] .no-results h3 {
+  color: var(--accent-primary);
+}
+
+[data-theme="light"] .no-results p {
+  color: var(--text-secondary);
+}

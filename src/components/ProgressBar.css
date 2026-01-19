@@ -1,0 +1,36 @@
+.progress {
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.progress-header span {
+  opacity: 0.8;
+}
+
+.progress-header strong {
+  color: #5bc0be;
+  font-weight: 600;
+}
+
+.bar {
+  height: 10px;
+  background: #2c2c2c;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, #5bc0be, #6fffe9);
+  transition: width 0.4s ease;
+  border-radius: 10px;
+}
